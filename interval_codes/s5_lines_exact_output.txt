@@ -1,0 +1,8 @@
+Part1 exact: Seidel S (2^15) with rank(S+3I)<=4: 480 ; of these PSD: 480 ; not equivalent to D5 lines: 0
+D5 lines rank of Gram: 4
+Part4: 4*sqrt2/5 - 27/25 = -27/25 + 4*sqrt(2)/5 = 0.05137084989847604 >0
+  5M^2-4M>=0 roots [0, 4/5] ; 4M-3M^2-1 = -(M - 1)*(3*M - 1) ; 5M^2-6M+1 = (M - 1)*(5*M - 1) ; 4a^2-6a+2 = 2*(M - 1)*(2*M - 1)
+  2cos d + cos(2pi/3-d) - sqrt3 cos(d-pi/6) = 0
+  beta^2 at c=1/2: 1/9 ; d beta^2/dc = -2/(3*(c + 1)**2)
+  sum bound 4 vectors pairwise < -1/3: 4+2*6*(-1/3) = 0 ; |B|=2 with b.b=-1/3: 4+2*(-1/3)+2*5*(-1/3) = 0
+Part5: local (4,7) example: norms/cap/pairs ok: True ; product violations: [] ; c of interior point = sqrt(2)/4 + 1/2

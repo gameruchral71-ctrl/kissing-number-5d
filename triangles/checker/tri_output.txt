@@ -1,0 +1,3 @@
+D5 T 80
+36 pts 36 max offdiag product over 200 rotations 1.0000000000000002
+norm ineqs [0, 4/5] [4/5 - sqrt(6)/5, sqrt(6)/5 + 4/5] tdich (m - 1)*(5*m + 1)

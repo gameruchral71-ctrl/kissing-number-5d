@@ -1,0 +1,21 @@
+== Part 1: cert13 re-derived independently ==
+coeffs [1389/14000, 67/700, 881/1500, 57/70, 8/21] all>0: True
+coeffs (integrals) [1389/14000, 67/700, 881/1500, 57/70, 8/21] True
+f(1) 791/400 f(-1) 63/400 f(-1/2) 127/800
+disc quadratic -663/1600
+roots of lam-f in [-1,-1/2]: 0 value at -3/4: 31011/1600000
+roots of f in (0,1/2): 0 f(1/4)= -1259/12800
+N bound with m_x<=13: 5659297/138900 40.743678905687545
+N=41 needs sum m_x >= 119982400/222369 539.5644177021078 ; with m_x<=13 sum<= 533
+N=40 needs sum m_x >= 111500000/222369 501.41881287409666
+== Part 2: Lemma T (products in [0,1/2] in R^5 => n<=10) ==
+disc in L: -n*(n - 10)/4
+at n=10 the double root L = [4]
+T(5) Gram entries: [0, 1/2, 1] eigen: {4: 1, 3/2: 4, 0: 5}
+adjacency eigen: {6: 1, 1: 4, -2: 5}
+complement is Petersen: True
+|sum|^2 = 40
+== Part 3: T(5) with two boundary pair-reps is impossible ==
+pairs of distinct reps checked: 90 failures: 0 ; forced |e'|^2 = 5/4 (needs 2)
+== Part 4: one rep alone: what it forces (for the record) ==
+[{E0: 1 - E1, E2: 1/2, E3: 1/2, E4: 1/2}]

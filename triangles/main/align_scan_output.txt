@@ -1,0 +1,24 @@
+alpha=-1.0000  min max-violation=0.00000
+alpha=-0.9967  min max-violation=0.11355
+alpha=-0.9933  min max-violation=0.15942
+alpha=-0.9900  min max-violation=0.19366
+alpha=-0.9867  min max-violation=0.22206
+alpha=-0.9833  min max-violation=0.24696
+alpha=-0.9800  min max-violation=0.26928
+alpha=-0.9133  min max-violation=0.49927
+alpha=-0.8467  min max-violation=0.53500
+alpha=-0.7800  min max-violation=0.52465
+alpha=-0.7133  min max-violation=0.49654
+alpha=-0.6467  min max-violation=0.40668
+alpha=-0.5800  min max-violation=0.37060
+alpha=-0.5133  min max-violation=0.42101
+alpha=-0.4467  min max-violation=0.38422
+alpha=-0.3800  min max-violation=0.51152
+alpha=-0.3333  min max-violation=0.66667
+alpha=-1 exact frame viol: 0.0
+alpha=-1 rotated th=0.3 viol: 0.0
+alpha=-1 rotated th=1.0 viol: 0.0
+zero-violation alphas: [np.float64(-1.0)]
+eps=0.01  min viol=1.936e-01  ratio viol/sqrt(eps)=1.936 ratio/eps=19.357
+eps=0.001  min viol=6.285e-02  ratio viol/sqrt(eps)=1.987 ratio/eps=62.847
+eps=0.0001  min viol=1.996e-02  ratio viol/sqrt(eps)=1.996 ratio/eps=199.614

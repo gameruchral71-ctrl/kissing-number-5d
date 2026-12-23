@@ -1,0 +1,7 @@
+relative bound d=3: 4
+relative bound d=4: 32/5
+D5: 40 points, all full, A2-pairs, link products in {-1/2,0,1/2}: True 40
+f(1)= 791/400  f(-1)= 63/400  f(-1/2)= 127/800
+N<= (f(1)+13 lam)/f0 = 5659297/138900 40.743678905687545
+N=41 needs sum_x m_x >= 119982400/222369 539.5644177021078  vs 13*41= 533
+half coset min norms: [5/4, 13/4, 21/4]

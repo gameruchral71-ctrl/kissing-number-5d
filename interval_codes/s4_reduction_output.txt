@@ -1,0 +1,19 @@
+Part1 f1 Gegenbauer coeffs: [2/7, 0, 4/3, 2, 8/21]
+ f1(1),f1(-1),f1(-1/2): 4 0 5/8
+ roots of f1 in (0,1/2): 0 f1(1/4)= -65/256
+Part2 threshold B=295/462 = 0.6385281385281385 ; roots of B-f1 in [-1,-1/2]: 0 ; B-f1(-3/4)= 6575/59136
+ M1=max f1 on [-1,-1/2] ~ 0.637362177327213 at [-0.564931389305649077689417982794] ; B-M1 ~ 0.00116596
+ also f1 < 0.6374 on [-1,-1/2]: roots 0 True
+Part3 arithmetic at N=40: 2/7*1600-4*40 = 2080/7 ; 40*15/2 - that = 20/7
+ per-point deficit bound 15/2-11*B = 10/21 ; 6x = 20/7 (=20/7 exactly; M1<B makes it strict)
+ non-full deficit 5/8, poor non-deep 5/4; 10*(10/21)= 100/21
+Part4 Lemma G': u-product (4t-1)/3 for t in (0,1/2): endpoints [-1/3, 1/3]
+Part5 root counts of ADE root systems of rank<=5:
+ systems with >=31 roots: [((('D', 5),), 40)]
+ max over others: 30
+Part6 D5* half coset norms 5/4+sum k(k+1): k(k+1) even -> [5/4, 13/4, 21/4, 29/4, 37/4, 45/4]
+Part7 D5 sanity: per-point f1 charge and S_4
+ charge of a D5 point (negative products) = 15/2
+ S_4(D5)= 15/2 ; check 460 = 3200/7 + 8/21*S4: 460
+Part8 cap types: deep x has m=|T|+p, |T|<=10, |T|=10=>p=0, p<=4; m>=12 cases:
+  [(3, 9, 12), (4, 8, 12), (4, 9, 13)]

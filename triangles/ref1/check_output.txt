@@ -1,0 +1,13 @@
+poly coeff diff: [0.]
+fourier max err: 3.552713678800501e-15
+six lines: best max|cos| = 0.338665794535932  min|cos| among pairs = 0.3306671007073555
+triangles through x (ordered pairs): 12
+Sec3 decomposition ok: True
+centre ip: 0.3333333333333333
+Yy matches (1)-form: True
+closure size: 36
+closure == 36 listed: True
+36-pt config valid kissing (max ip): 1.0
+max norm^2 with m>0 (sampled): 1.9671849792354321
+D5 triangles: 80
+Sec2 random violations: 0

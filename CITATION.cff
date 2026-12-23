@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo record of the result you use (see README.md). To cite the collection of checkers, use this entry. It has not been peer-reviewed."
+title: "Kissing number in five dimensions: certificates and checkers"
+type: software
+authors:
+  - family-names: Nyam-Osor
+    given-names: Uchral
+license: MIT
+repository-code: "https://github.com/gameruchral71-ctrl/kissing-number-5d"
+abstract: >-
+  Exact certificates and programs that check them, for side results about
+  kissing configurations in five dimensions. The mathematics and code were produced
+  with AI models in a project directed by Uchral Nyam-Osor.

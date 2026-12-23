@@ -1,0 +1,11 @@
+Part 1: f = t**4 + 7*t**3/2 + t**2 - 3*t/2 ; f'' = 12*t**2 + 21*t + 2 (all coefficients >= 0, f''(0)=2>0)
+  f on [0,1/2] <= 0: roots of f in (0,1/2): 0 ; f(1/4) = -65/256
+Part 2: h = -7*c**4/4 + 19*c**3/8 + 17*c**2/16 - 39*c/32 + 5/32 ; h(1/2) = 0
+Part 3: lam, S0, mu, M = 5/4 19/5 457/100 -97/50
+  P(c) = 9c^4 (psi - mu h - M) = 28791*c**8/400 - 78147*c**7/800 - 69921*c**6/1600 + 160407*c**5/3200 + 98747*c**4/3200 - 15*c**3 - 233*c**2/40 + 1
+  real roots of P in [1/2,1]: 0 ; P(1/2) = -3/3200 ; P(1) = -6597/800
+  C = 355/64 ; C + S0^2/4 + 6M + (10/21)mu = -10313/33600 = -0.3069345238095238
+  identity check (17/12)lam^2: 3lam^2 + 2lam^2/3 - 9lam^2/4 = 0
+Part 4 (float sanity, not used in proofs):
+   c = [0.5 0.5 0.5 0.9] ; (trF)^2/4 = 11.6560 <= trF^2 = 12.1180 <= upper bound 12.5789 ; termwise bounds ok: True
+   c = [0.5    0.5    0.8536] ; (trF)^2/4 = 12.6885 <= trF^2 = 13.1440 <= upper bound 13.2704 ; termwise bounds ok: True

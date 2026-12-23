@@ -1,0 +1,264 @@
+{
+ "24298324": {
+  "title": "A kissing configuration in dimension five with at least 43 points has at most five antipodal pairs",
+  "doi": "10.5281/zenodo.24298324",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 167,
+    "md5": "0a854285b19ab313b73530a79d1a328f"
+   },
+   "paircap.pdf": {
+    "size": 692440,
+    "md5": "5703b81eaf920c1ab7c34830ff2a9a6c"
+   },
+   "paircap_supplement.zip": {
+    "size": 209940,
+    "md5": "dbfcb6a6055045d60e3e627b9bede0e0"
+   }
+  }
+ },
+ "24383942": {
+  "title": "A formally verified three-point bound: a kissing configuration in dimension five with at least 43 points has at most five antipodal pairs",
+  "doi": "10.5281/zenodo.24383942",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 177,
+    "md5": "52741225ba66645d33686c0b48753646"
+   },
+   "paircap_lean.pdf": {
+    "size": 462098,
+    "md5": "07a507230f132af6eb25aa9b2bcc45ac"
+   },
+   "paircap_lean_supplement.zip": {
+    "size": 66506842,
+    "md5": "0a41855335cd2dc19fc50db1a934c0c7"
+   }
+  }
+ },
+ "24223088": {
+  "title": "A formal proof in Lean 4 that A(4, arccos 1/3) = 14",
+  "doi": "10.5281/zenodo.24223088",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 169,
+    "md5": "d4ea610705bff85013de29ece0a2dfd4"
+   },
+   "ct1_lean.pdf": {
+    "size": 209498,
+    "md5": "56f3d721baa272593f1695be63a4ca65"
+   },
+   "ct1_lean_supplement.zip": {
+    "size": 5030047,
+    "md5": "234e30c4d827f2c0c9f8f1144ec9f6a9"
+   }
+  }
+ },
+ "25117968": {
+  "title": "Upper bounds on the largest minimal angle of 41, 42 and 43 points on S^4",
+  "doi": "10.5281/zenodo.25117968",
+  "license": "CC-BY-4.0",
+  "files": {
+   "NOTE.md": {
+    "size": 5476,
+    "md5": "0b036cd6ba3fd3e85c3676be62fdae4b"
+   },
+   "README_lean.md": {
+    "size": 3570,
+    "md5": "547e33484cfda85081155e57f36a3f99"
+   },
+   "SHA256SUMS": {
+    "size": 351,
+    "md5": "1760a64ecfe17478da608e04e80eb62b"
+   },
+   "angle41_v2_certs_and_checkers.tar.gz": {
+    "size": 15853483,
+    "md5": "736c7b852ea3bbae91bae1e08ad92abf"
+   },
+   "anglelean_src_12dec.tar.gz": {
+    "size": 515379,
+    "md5": "edaa1d73a686482010d8c9f2d6eee122"
+   }
+  }
+ },
+ "25132574": {
+  "title": "Exact lower bounds on the level-2 Lasserre bound for the kissing number in dimension five at small kernels",
+  "doi": "10.5281/zenodo.25132574",
+  "license": "CC-BY-4.0",
+  "files": {
+   "ADDENDUM2_12DEC.md": {
+    "size": 3054,
+    "md5": "cc0007acb29bc3818da4e8ea21afea4f"
+   },
+   "ADDENDUM_12DEC.md": {
+    "size": 4384,
+    "md5": "dd5a6e5807b19c5cc65b9b654be57e2d"
+   },
+   "NOTE.md": {
+    "size": 6154,
+    "md5": "a91a06ea694024a34a3421d34aefe3d1"
+   },
+   "SHA256SUMS": {
+    "size": 1164,
+    "md5": "907d002e06780811fb6103cd5145f8d6"
+   },
+   "get_zonal.sh": {
+    "size": 421,
+    "md5": "820ea200f9a790be32b1e5a3a9800f8a"
+   },
+   "lb2_check.py": {
+    "size": 10225,
+    "md5": "1614a2112db258ae41eced1d6e73df06"
+   },
+   "lb2_own2.py": {
+    "size": 10264,
+    "md5": "91c64507786f24000262e3fcd714497b"
+   },
+   "newton_12dec.tar.gz": {
+    "size": 3772306,
+    "md5": "42c49d9a378d3c1f0dae002b9c057379"
+   },
+   "shiftdual_12dec.tar.gz": {
+    "size": 6153119,
+    "md5": "3d1e01805cab66a2938d5e285aa2967a"
+   },
+   "witness_10_10.json": {
+    "size": 3700511,
+    "md5": "1f7a45a7f4c34984276bfec9d9d958c8"
+   },
+   "witness_14_14.json": {
+    "size": 6110590,
+    "md5": "af057e1b765b27c1dc87048b176dea01"
+   },
+   "witness_16_16.json": {
+    "size": 6129669,
+    "md5": "369b929fca9b437652e85ba2a7fc7afc"
+   },
+   "witness_8_8.json": {
+    "size": 4285989,
+    "md5": "d0377844ca4a083cc7d71771fbd95b05"
+   },
+   "zonalstore_5.sha256": {
+    "size": 100569,
+    "md5": "68257bebd1c390af1a79e9403a693e30"
+   },
+   "zonalstore_5.tar.gz": {
+    "size": 754763,
+    "md5": "1ce388d09cfdaf41001e61e516e272f1"
+   }
+  }
+ },
+ "25460068": {
+  "title": "A fully formal Lean proof that the level-2 SDP for the kissing number in dimension 5 has value at least 44.195 at degree (12,12)",
+  "doi": "10.5281/zenodo.25460068",
+  "license": "CC-BY-4.0",
+  "files": {
+   "MD5.txt": {
+    "size": 1624,
+    "md5": "4065a94756c23f1aa07837692146b09b"
+   },
+   "PAPER.md": {
+    "size": 6642,
+    "md5": "7f1dfabeb87a138e286a856638432b08"
+   },
+   "RESULT.md": {
+    "size": 3905,
+    "md5": "98ae7d4617cffa91699a4282e039f535"
+   },
+   "checker_replay.log": {
+    "size": 923,
+    "md5": "079c3dc06b9e8814f4fa67667f2faf23"
+   },
+   "lean.zip": {
+    "size": 69797,
+    "md5": "af24cb59736af7aacf65115d1d775fcb"
+   }
+  }
+ },
+ "25480821": {
+  "title": "Forty contacts for two translates of a lattice in dimension five",
+  "doi": "10.5281/zenodo.25480821",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 165,
+    "md5": "9600838a91eff51d0841811d482da0ef"
+   },
+   "twotranslate.md": {
+    "size": 15304,
+    "md5": "792045e3415546d54641eaf298ea665c"
+   },
+   "twotranslate.pdf": {
+    "size": 186983,
+    "md5": "df85b5e215c09da3c481db9bd548dc73"
+   }
+  }
+ },
+ "25504619": {
+  "title": "A sharp five-dimensional kissing bound with an acute-angle gap",
+  "doi": "10.5281/zenodo.25504619",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 157,
+    "md5": "cb58df10831e421e30d879cf8fe3dad5"
+   },
+   "acutegap.md": {
+    "size": 38115,
+    "md5": "fed54cac061ecd26cdf9d5d7fdc8128f"
+   },
+   "acutegap.pdf": {
+    "size": 276695,
+    "md5": "6877edfb136a49f8f1cacc0195701dac"
+   }
+  }
+ },
+ "25527789": {
+  "title": "Five-dimensional spherical codes with no inner products in (-1/2, 0): at most 40 points, with equality only for D5",
+  "doi": "10.5281/zenodo.25527789",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 253,
+    "md5": "0274a436913198e8df546e4458f8494d"
+   },
+   "interval40.md": {
+    "size": 39715,
+    "md5": "b4bc65f934d23de8d209261ce14ada56"
+   },
+   "interval40.pdf": {
+    "size": 308445,
+    "md5": "c65ee1b0751a6d62e4aef2cdda485292"
+   },
+   "interval40_scripts.tar.gz": {
+    "size": 16185,
+    "md5": "3935d2ff3ee09f135a738a7f880e3740"
+   }
+  }
+ },
+ "25535547": {
+  "title": "Eighty zero-sum triples characterise D5 among five-dimensional kissing configurations",
+  "doi": "10.5281/zenodo.25535547",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 238,
+    "md5": "fbed875ec176c930347d454f37e23692"
+   },
+   "tri80.md": {
+    "size": 18685,
+    "md5": "a913818ddc3cf32da9040be89609e952"
+   },
+   "tri80.pdf": {
+    "size": 232106,
+    "md5": "02e288ebdce17868f5b1e64fe19fdbeb"
+   },
+   "tri80_scripts.tar.gz": {
+    "size": 4861,
+    "md5": "87d8d384b97e304bf1895166bc33f156"
+   }
+  }
+ }
+}

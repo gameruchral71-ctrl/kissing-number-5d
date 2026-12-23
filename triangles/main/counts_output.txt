@@ -1,0 +1,6 @@
+D5 n,maxip,T,degree-hist: (40, np.float64(1.0), 80, array([ 0,  0,  0,  0,  0,  0, 40]))
+L5 n,maxip,T,degree-hist: (40, np.float64(1.0), 32, array([16,  0,  0,  0, 24]))
+twisted36 th=0.000 n=36 maxip=1.0000 T=56 deghist=[ 0  0  0  0 24  0 12]
+twisted36 th=0.400 n=36 maxip=1.0000 T=32 deghist=[ 0  0 30  0  0  0  6]
+twisted36 th=0.785 n=36 maxip=1.0000 T=32 deghist=[ 0  0 30  0  0  0  6]
+twisted36 th=1.571 n=36 maxip=1.0000 T=56 deghist=[ 0  0  0  0 24  0 12]
