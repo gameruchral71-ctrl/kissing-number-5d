@@ -260,5 +260,28 @@
     "md5": "87d8d384b97e304bf1895166bc33f156"
    }
   }
+ },
+ "25568120": {
+  "title": "Five-dimensional spherical codes with inner products in [c, 1/2]: exact thresholds for 7, 9 and 10 points",
+  "doi": "10.5281/zenodo.25568120",
+  "license": "CC-BY-4.0",
+  "files": {
+   "SHA256SUMS": {
+    "size": 250,
+    "md5": "4ddbe725dc68462be5d5567eb27315e6"
+   },
+   "staircase.md": {
+    "size": 25589,
+    "md5": "4b6746fbae4fb0aa7ff9d7d9dec61cf6"
+   },
+   "staircase.pdf": {
+    "size": 291211,
+    "md5": "a9ebefe33cfcf5bc6bf9ad6701b210e7"
+   },
+   "staircase_scripts.tar.gz": {
+    "size": 124240,
+    "md5": "6f233950c4a6b84c3da571258d34c455"
+   }
+  }
  }
 }

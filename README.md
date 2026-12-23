@@ -34,7 +34,11 @@ You should see one `PASS` line per check and `All checks passed.` at the end.
 | [`interval_codes`](interval_codes) | A configuration with no angle strictly between 90° and 120° has at most 40 points, and only the root system D5 reaches 40. | Written proof; scripts check its finite steps | [paper](https://doi.org/10.5281/zenodo.25527789) |
 | [`triangles`](triangles) | A configuration has at most 80 triples of points that add up to zero, and only D5 reaches 80. | Written proof; scripts are numerical sanity checks | [paper](https://doi.org/10.5281/zenodo.25535547) |
 
-Two more results have a written proof and no code: [two translates of a lattice](https://doi.org/10.5281/zenodo.25480821) (at most 40 contacts) and [configurations whose only acute angle is 60°](https://doi.org/10.5281/zenodo.25504619) (at most 40 points).
+Three more results are on Zenodo only:
+
+- [Two translates of a lattice](https://doi.org/10.5281/zenodo.25480821): a sphere packing whose centres are a lattice and one shifted copy of it has at most 40 contacts per sphere. Written proof, no code.
+- [Only acute angle 60°](https://doi.org/10.5281/zenodo.25504619): a configuration in which every acute angle is exactly 60° has at most 40 points. Written proof, no code.
+- [Inner products in [c, 1/2]](https://doi.org/10.5281/zenodo.25568120): for every c > 0 there are at most 8 such points, while c = 0 allows 10. Its exact scripts come with the record: `python3 fetch.py 25568120`.
 
 The Lean 4 projects are too large to copy here. [`lean`](lean) says what each one proves and how to download and build it.
 
@@ -54,6 +58,15 @@ To see that a checker does reject bad input, damage the certificate on purpose:
 ```bash
 python3 antipodal_pairs/checker2/ref4_verify_m.py antipodal_pairs/certificate/bv3tm_k7_d8a.json --tamper psd
 ```
+
+## Plans
+
+- Add each new five-dimensional result here when it is published, together with its checker.
+- Document one certificate format and write one checker that reads every three-point certificate here.
+- Build the Lean projects automatically, so that new Lean and Mathlib versions are tested.
+- Add a small tool that checks any list of points exactly.
+
+The long-term aim is to help close the gap between 40 and 43. Bug reports, second implementations and corrections are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Files
 
