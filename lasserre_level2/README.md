@@ -1,6 +1,7 @@
 # How far the level-2 program can go
 
-The bound 43 in Tomar's preprint comes from a semidefinite program called the level-2 Lasserre program. Its size is set by two kernel degrees. These witnesses prove a floor under the value of the program (its pointwise version, so any sum-of-squares degree is covered):
+The bound 43 in Tomar's preprint comes from a semidefinite program called the level-2 Lasserre program. Its size is set by two kernel degrees. These witnesses prove a floor under the value of the program as defined in the package of de Laat, Leijenhorst and de Muinck Keizer. They use its pointwise version, so any sum-of-squares degree is covered.
+
 
 | Kernel | Value is at least | So it cannot prove |
 |---|---|---|
